@@ -1,0 +1,63 @@
+# --- Project data & large corpora (keep workspace under 50 GB & protect raw data) ---
+data/raw/*
+!data/raw/.gitkeep
+data/clean_core/*
+!data/clean_core/.gitkeep
+data/synthetic/*
+!data/synthetic/.gitkeep
+
+# Ignore SQLite databases everywhere except the demo sample
+*.sqlite
+*.sqlite3
+*.db
+!data/samples/demo_corpus.sqlite
+
+# --- Local models, caches & artifacts ---
+models/
+checkpoints/
+artifacts/
+*.pkl
+*.joblib
+*.bin
+*.safetensors
+*.pt
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+ENV/
+
+# --- Testing, linting & typing ---
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+
+# --- Environment variables & secrets ---
+.env
+.env.*
+!.env.example
+
+# --- OS / IDE ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
